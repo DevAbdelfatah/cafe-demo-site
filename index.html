@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-l="ar" data-title-ar="قهوة الميناء | محمصة قهوة مختصة في الإسكندرية" data-title-en="Mina Coffee Roasters | Specialty coffee in Alexandria">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>قهوة الميناء | Mina Coffee</title>
+<meta name="description" content="قهوة الميناء: محمصة ومقهى قهوة مختصة على كورنيش الإسكندرية. Mina Coffee Roasters, specialty coffee on the Alexandria corniche.">
+<meta name="theme-color" content="#2a1a12">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&family=Cairo:wght@400;600;700;800&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f5ede2;--paper:#fbf6ee;--esp:#2a1a12;--mocha:#4a3023;--car:#c0793a;--carD:#a2602a;--sage:#6f7f63;--line:rgba(42,26,18,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--esp);font:400 16px/1.7 'Cairo','Inter',sans-serif;overflow-x:hidden}
+html[data-l=en] body{font-family:'Inter','Cairo',sans-serif;line-height:1.65}
+html[data-l=en] [lang=ar],html[data-l=ar] [lang=en]{display:none!important}
+h1,h2,h3,h4{font-family:'Cairo',sans-serif;font-weight:800;line-height:1.3}
+html[data-l=en] h1,html[data-l=en] h2,html[data-l=en] h3,html[data-l=en] h4{font-family:'Fraunces',serif;font-weight:700;letter-spacing:-.01em}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;font-weight:700;font-size:16px;border:1.5px solid transparent;transition:.25s;cursor:pointer;font-family:inherit}
+.btn.p{background:var(--car);color:#fff}.btn.p:hover{background:var(--carD);transform:translateY(-2px)}
+.btn.g{border-color:rgba(255,255,255,.55);color:#fff}.btn.g:hover{background:rgba(255,255,255,.12)}
+.eyebrow{display:inline-block;color:var(--car);font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
+html[data-l=ar] .eyebrow{letter-spacing:0;font-size:15px}
+/* nav */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:.3s;padding-top:env(safe-area-inset-top)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.nav.sc{background:rgba(42,26,18,.94);backdrop-filter:blur(10px);box-shadow:0 6px 24px rgba(0,0,0,.18)}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font-family:'Reem Kufi',sans-serif;font-size:22px;font-weight:700}
+html[data-l=en] .logo{font-family:'Fraunces',serif;font-size:21px}
+.logo svg{width:34px;height:34px}
+.links{display:none;gap:30px;color:#fff;font-weight:600}.links a{opacity:.85}.links a:hover{opacity:1;color:#ffcf9f}
+.tools{display:flex;align-items:center;gap:10px}
+.langbtn{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:7px 16px;font:700 14px 'Inter',sans-serif;cursor:pointer;min-height:40px}
+.burger{width:44px;height:44px;border-radius:50%;background:none;border:0;color:#fff;cursor:pointer;display:grid;place-items:center}
+.burger i,.burger i::before,.burger i::after{display:block;width:22px;height:2px;background:#fff;border-radius:2px;content:'';position:relative;transition:.3s}
+.burger i::before{position:absolute;top:-7px}.burger i::after{position:absolute;top:7px}
+.mo .burger i{background:transparent}.mo .burger i::before{top:0;transform:rotate(45deg)}.mo .burger i::after{top:0;transform:rotate(-45deg)}
+.drawer{position:fixed;inset:0;background:var(--esp);z-index:40;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:22px;font:700 28px 'Reem Kufi','Cairo';color:#fff;opacity:0;pointer-events:none;transition:.3s}
+html[data-l=en] .drawer{font-family:'Fraunces',serif}
+.mo .drawer{opacity:1;pointer-events:auto}.mo{overflow:hidden}
+@media(min-width:860px){.links{display:flex}.burger{display:none}}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;background:#1c110b}
+.hero .bg{position:absolute;inset:0;background:center/cover}
+.hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,17,11,.55) 0%,rgba(28,17,11,.15) 35%,rgba(28,17,11,.88) 100%)}
+.hero .wrap{position:relative;z-index:2;padding:130px 0 56px}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600;margin-bottom:20px}
+.badge i{width:9px;height:9px;border-radius:50%;background:#7bd88f;box-shadow:0 0 0 4px rgba(123,216,143,.25)}.badge.off i{background:#e0a35a;box-shadow:0 0 0 4px rgba(224,163,90,.25)}
+.hero h1{font-size:clamp(40px,11vw,84px);margin-bottom:16px;max-width:16ch}
+html[data-l=ar] .hero h1{line-height:1.2}
+.hero p.lead{font-size:clamp(16px,4.2vw,20px);max-width:36em;opacity:.92;margin-bottom:28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+/* strip */
+.strip{background:var(--esp);color:#f5ede2;padding:22px 0}
+.strip .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 10px;text-align:center}
+.strip b{display:block;font:700 26px 'Reem Kufi','Cairo';color:#e7a566}html[data-l=en] .strip b{font-family:'Fraunces',serif}
+.strip span.s{font-size:14px;opacity:.8}
+@media(min-width:760px){.strip .wrap{grid-template-columns:repeat(4,1fr)}}
+section{padding:84px 0}
+.head{max-width:640px;margin-bottom:40px}.head h2{font-size:clamp(30px,7vw,46px)}
+.head p{color:var(--mocha);margin-top:12px}
+/* about */
+.about .wrap{display:grid;gap:36px;align-items:center}
+.about .pic{position:relative}.about .pic img{border-radius:24px;aspect-ratio:4/5;object-fit:cover;width:100%;box-shadow:0 24px 50px -20px rgba(42,26,18,.5)}
+.about .tag{position:absolute;inset-block-end:-18px;inset-inline-end:16px;background:var(--car);color:#fff;border-radius:18px;padding:14px 20px;font-weight:700;box-shadow:0 12px 30px -10px rgba(162,96,42,.7)}
+.about .tag b{font:700 30px 'Reem Kufi','Cairo';display:block;line-height:1.1}
+.about h2{font-size:clamp(30px,7vw,46px);margin-bottom:16px}.about p{color:var(--mocha);margin-bottom:14px}
+.feat{display:grid;gap:14px;margin-top:24px}
+.feat div{display:flex;gap:14px;align-items:flex-start}
+.feat svg{flex:none;width:44px;height:44px;padding:10px;border-radius:14px;background:#efe2d0;color:var(--carD)}
+.feat strong{display:block}.feat small{font-size:15px;color:var(--mocha)}
+@media(min-width:860px){.about .wrap{grid-template-columns:1fr 1fr;gap:72px}}
+/* menu */
+.menu{background:var(--cream)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tab{flex:none;padding:10px 16px;border-radius:999px;border:1.5px solid var(--line);background:transparent;font-weight:700;font-size:15px;font-family:inherit;color:var(--esp);cursor:pointer;transition:.2s;min-height:44px}
+.tab.on{background:var(--esp);color:#fff;border-color:var(--esp)}
+.panel{display:none}.panel.on{display:block;animation:fd .4s}
+@keyframes fd{from{opacity:0;transform:translateY(8px)}}
+.panel ul{list-style:none;display:grid;gap:4px 56px}
+@media(min-width:860px){.panel ul{grid-template-columns:1fr 1fr}}
+.it{display:flex;align-items:baseline;gap:10px;padding:16px 0;border-bottom:1px dashed var(--line)}
+.itx{flex:0 1 auto;min-width:0}.itx h4{font-size:19px}.itx p{font-size:14.5px;color:var(--mocha);line-height:1.5;margin-top:2px}
+.dots{flex:1}.pr{flex:none;font-weight:800;color:var(--carD);white-space:nowrap;font-size:16px}
+.it{align-items:flex-start}.it .pr{margin-top:3px}
+/* gallery */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grid figure{overflow:hidden;border-radius:20px;aspect-ratio:1;position:relative}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .8s}.grid figure:hover img{transform:scale(1.06)}
+.grid figure:first-child{grid-column:span 2;aspect-ratio:16/10}
+.grid figcaption{position:absolute;inset:auto 0 0 0;padding:34px 16px 14px;background:linear-gradient(transparent,rgba(28,17,11,.78));color:#fff;font-weight:600;font-size:14.5px}
+@media(min-width:860px){.grid{grid-template-columns:2fr 1fr 1fr;grid-template-rows:1fr 1fr}.grid figure{aspect-ratio:auto}.grid figure:first-child{grid-column:1;grid-row:span 2;aspect-ratio:auto}.grid figure{min-height:260px}}
+/* visit */
+.visit{background:var(--esp);color:#f5ede2}.visit .head p{color:#cdb9a6}
+.vgrid{display:grid;gap:20px}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:26px}
+.card h3{font-size:22px;margin-bottom:16px;color:#f0b97d}
+.hrs{list-style:none}.hrs li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.1)}.hrs li:last-child{border:0}
+.hrs .t{font-weight:700;white-space:nowrap}.hrs li.today{color:#f0b97d}
+.map{border-radius:18px;height:170px;margin-bottom:18px;position:relative;overflow:hidden;background:
+ radial-gradient(circle at 70% 40%,rgba(192,121,58,.35),transparent 40%),
+ linear-gradient(135deg,#3a251a,#2a1a12)}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+.map svg.pin{inset:auto;position:absolute;left:50%;top:46%;transform:translate(-50%,-100%);width:40px;height:40px;color:#e7a566}
+.addr{display:flex;gap:12px;margin-bottom:12px;align-items:flex-start}.addr svg{flex:none;width:22px;height:22px;color:#f0b97d;margin-top:4px}
+.cbtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+@media(min-width:860px){.vgrid{grid-template-columns:1fr 1fr}}
+footer{background:#1c110b;color:#bfa995;padding:28px 0 calc(28px + env(safe-area-inset-bottom));font-size:14.5px}
+footer .wrap{display:flex;flex-direction:column;gap:6px;align-items:center;text-align:center}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="cup" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 18h26v10a12 12 0 0 1-12 12h-2A12 12 0 0 1 8 28V18Z"/><path d="M34 21h3a5 5 0 0 1 0 10h-4"/><path d="M16 8c0 3 3 3 3 6M24 8c0 3 3 3 3 6"/></symbol>
+<symbol id="leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 9 11 4 20 4c0 9-5 15-15 15Z"/><path d="M5 19c3-5 6-8 10-10"/></symbol>
+<symbol id="fire" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c1 4 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-9Z"/></symbol>
+<symbol id="wifi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9a15 15 0 0 1 20 0M5.5 12.5a10 10 0 0 1 13 0M9 16a5 5 0 0 1 6 0"/><circle cx="12" cy="19.5" r=".8"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+</defs></svg>
+<nav class="nav"><div class="wrap">
+ <a class="logo" href="#top"><svg><use href="#cup"/></svg><span lang="ar">قهوة الميناء</span><span lang="en">Mina Coffee</span></a>
+ <div class="links"><a href="#about"><span lang="ar">قصتنا</span><span lang="en">Our story</span></a><a href="#menu"><span lang="ar">القائمة</span><span lang="en">Menu</span></a><a href="#gallery"><span lang="ar">المعرض</span><span lang="en">Gallery</span></a><a href="#visit"><span lang="ar">زورنا</span><span lang="en">Visit</span></a></div>
+ <div class="tools"><button class="langbtn" aria-label="Language"><span lang="ar">English</span><span lang="en">العربية</span></button><button class="burger" aria-label="Menu"><i></i></button></div>
+</div></nav>
+<div class="drawer"><a href="#about"><span lang="ar">قصتنا</span><span lang="en">Our story</span></a><a href="#menu"><span lang="ar">القائمة</span><span lang="en">Menu</span></a><a href="#gallery"><span lang="ar">المعرض</span><span lang="en">Gallery</span></a><a href="#visit"><span lang="ar">زورنا</span><span lang="en">Visit</span></a></div>
+<header class="hero" id="top"><div class="bg" data-img="cafe-hero" role="img" aria-label="Latte"></div><div class="wrap">
+ <div class="badge" id="openb"><i></i><span id="opent"></span></div>
+ <h1><span lang="ar">قهوة مختصة، على مهلك</span><span lang="en">Specialty coffee, unhurried</span></h1>
+ <p class="lead"><span lang="ar">نحمّص بن اليوم، ونحضّرها كأنك الضيف الوحيد. على كورنيش الإسكندرية، بين البحر والكتب.</span><span lang="en">We roast small batches and brew each cup like you are our only guest. On the Alexandria corniche, between the sea and the books.</span></p>
+ <div class="cta"><a class="btn p" href="#menu"><span lang="ar">شوف القائمة</span><span lang="en">See the menu</span></a><a class="btn g" href="#visit"><span lang="ar">كيف توصلنا</span><span lang="en">Find us</span></a></div>
+</div></header>
+<div class="strip"><div class="wrap">
+ <div><b><span lang="ar">٢٠١٩</span><span lang="en">2019</span></b><span class="s"><span lang="ar">بدأنا المحمصة</span><span lang="en">Roasting since</span></span></div>
+ <div><b><span lang="ar">٣</span><span lang="en">3</span></b><span class="s"><span lang="ar">أنواع بن من مزارع مختارة</span><span lang="en">Single-origin beans</span></span></div>
+ <div><b><span lang="ar">٤٫٩</span><span lang="en">4.9</span></b><span class="s"><span lang="ar">تقييم الضيوف</span><span lang="en">Guest rating</span></span></div>
+ <div><b><span lang="ar">٧ أيام</span><span lang="en">7 days</span></b><span class="s"><span lang="ar">مفتوحين طول الأسبوع</span><span lang="en">Open every week</span></span></div>
+</div></div>
+<section class="about" id="about"><div class="wrap">
+ <div class="pic rv"><img data-img="cafe-1" alt="" loading="lazy"><div class="tag"><b><span lang="ar">طازج يوميًا</span><span lang="en">Fresh daily</span></b><span lang="ar">تحميص خفيف ومتوسط</span><span lang="en">Light and medium roasts</span></div></div>
+ <div class="rv"><span class="eyebrow"><span lang="ar">قصتنا</span><span lang="en">Our story</span></span>
+ <h2><span lang="ar">مكان صغير، وكوب نعمله بضمير</span><span lang="en">A small place with a careful cup</span></h2>
+ <p><span lang="ar">بدأت قهوة الميناء من محمصة صغيرة في الإسكندرية، وفكرة بسيطة: القهوة الجيدة لا تحتاج تعقيدًا، تحتاج بنًّا طازجًا ووقتًا صحيحًا ويدًا تهتم.</span><span lang="en">Mina Coffee started as a tiny roastery in Alexandria with a simple idea: good coffee needs fresh beans, the right timing and someone who cares.</span></p>
+ <p><span lang="ar">نختار حبوبنا من مزارع نعرف أصحابها، ونحمّصها كل أسبوع، ونقدّمها في مكان دافئ تجلس فيه ساعة أو يوم كامل.</span><span lang="en">We buy from farms whose owners we know, roast every week, and serve it in a warm room where you can stay an hour or the whole day.</span></p>
+ <div class="feat">
+  <div><svg><use href="#fire"/></svg><span><strong><span lang="ar">تحميص أسبوعي</span><span lang="en">Roasted weekly</span></strong><small><span lang="ar">لا بن قديم على الرفوف</span><span lang="en">No stale beans on our shelves</span></small></span></div>
+  <div><svg><use href="#leaf"/></svg><span><strong><span lang="ar">مزارع مختارة</span><span lang="en">Chosen farms</span></strong><small><span lang="ar">إثيوبيا، كولومبيا، البرازيل</span><span lang="en">Ethiopia, Colombia, Brazil</span></small></span></div>
+  <div><svg><use href="#wifi"/></svg><span><strong><span lang="ar">مكان للشغل والقعدة</span><span lang="en">Made for work and company</span></strong><small><span lang="ar">واي فاي سريع وأركان هادية</span><span lang="en">Fast Wi-Fi and quiet corners</span></small></span></div>
+ </div></div>
+</div></section>
+<section class="menu" id="menu"><div class="wrap">
+ <div class="head rv"><span class="eyebrow"><span lang="ar">القائمة</span><span lang="en">The menu</span></span><h2><span lang="ar">اللي بنعمله كل يوم</span><span lang="en">What we make every day</span></h2><p><span lang="ar">الأسعار بالجنيه المصري وتشمل الضريبة.</span><span lang="en">Prices in Egyptian pounds, tax included.</span></p></div>
+ <div class="tabs" role="tablist">
+  <button class="tab on" data-t="hot"><span lang="ar">مشروبات ساخنة</span><span lang="en">Hot drinks</span></button>
+  <button class="tab" data-t="cold"><span lang="ar">مشروبات باردة</span><span lang="en">Cold drinks</span></button>
+  <button class="tab" data-t="bake"><span lang="ar">مخبوزات وحلويات</span><span lang="en">Bakery & sweets</span></button>
+ </div>
+ <div class="panel on" id="hot"><ul><li class="it"><div class="itx"><h4><span lang="ar">إسبريسو مزدوج</span><span lang="en">Double Espresso</span></h4><p><span lang="ar">شوت مزدوج من بن محمّص طازج</span><span lang="en">Double shot of freshly roasted beans</span></p></div><i class="dots"></i><span class="pr"><span lang="ar">٥٥ ج.م</span><span lang="en">EGP 55</span></span></li><li class="it"><div class="itx"><h4><span lang="ar">فلات وايت</span><span lang="en">Flat White</span></h4><p><span lang="ar">إسبريسو مع حليب مخملي</span><span lang="en">Espresso with velvety milk</span></p></div><i class="dots"></i><span class="pr"><span lang="ar">٧٥ ج.م</span><span lang="en">EGP 75</span></span></li><li class="it"><div class="itx"><h4><span lang="ar">لاتيه الكراميل المملّح</span><span lang="en">Salted Caramel Latte</span></h4><p><span lang="ar">كراميل منزلي وقليل من الملح</span><span lang="en">House caramel with a pinch of sea salt</span></p></div><i class="dots"></i><span class="pr"><span lang="ar">٩٠ ج.م</span><span lang="en">EGP 90</span></span></li><li class="it"><div class="itx"><h4><span lang="ar">قهوة تركي بالهيل</span><span lang="en">Cardamom Turkish Coffee</span></h4><p><span lang="ar">على الرمل بالطريقة التقليدية</span><span lang="en">Slow-brewed on hot sand, the old way</span></p></div><i class="dots"></i><span class="pr"><span lang="ar">٥٠ ج.م</span><span lang="en">EGP 50</span></span></li><li class="it"><div class="itx"><h4><span lang="ar">بور أوفر V60</span><span lang="en">V60 Pour-Over</span></h4><p><span lang="ar">اختيار الباريستا من بن الشهر</span><span lang="en">Barista's pick from the bean of the month</span></p></div><i class="dots"></i><span class="pr"><span lang="ar">٩٥ ج.م</span><span lang="en">EGP 95</span></span></li></ul></div>
+ <div class="panel" id="cold"><ul><li class="it"><div class="itx"><h4><span lang="ar">آيس سبانش لاتيه</span><span lang="en">Iced Spanish Latte</span></h4><p><span lang="ar">حليب مكثّف وإسبريسو على الثلج</span><span lang="en">Condensed milk and espresso over ice</span></p></div><i class="dots"></i><span class="pr"><span lang="ar">٩٥ ج.م</span><span lang="en">EGP 95</span></span></li><li class="it"><div class="itx"><h4><span lang="ar">كولد برو</span><span lang="en">Cold Brew</span></h4><p><span lang="ar">مخمّر ١٨ ساعة، ناعم وخفيف الحموضة</span><span lang="en">Steeped 18 hours, smooth and low in acid</span></p></div><i class="dots"></i><span class="pr"><span lang="ar">٨٥ ج.م</span><span lang="en">EGP 85</span></span></li><li class="it"><div class="itx"><h4><span lang="ar">آيس ماتشا</span><span lang="en">Iced Matcha</span></h4><p><span lang="ar">ماتشا يابانية مع حليب الشوفان</span><span lang="en">Japanese matcha with oat milk</span></p></div><i class="dots"></i><span class="pr"><span lang="ar">١٠٠ ج.م</span><span lang="en">EGP 100</span></span></li><li class="it"><div class="itx"><h4><span lang="ar">ليمون بالنعناع</span><span lang="en">Mint Lemonade</span></h4><p><span lang="ar">عصير طازج بالنعناع البلدي</span><span lang="en">Fresh-pressed with garden mint</span></p></div><i class="dots"></i><span class="pr"><span lang="ar">٦٠ ج.م</span><span lang="en">EGP 60</span></span></li></ul></div>
+ <div class="panel" id="bake"><ul><li class="it"><div class="itx"><h4><span lang="ar">كرواسون بالزبدة</span><span lang="en">Butter Croissant</span></h4><p><span lang="ar">مخبوز كل صباح، طبقات ذهبية</span><span lang="en">Baked every morning, golden layers</span></p></div><i class="dots"></i><span class="pr"><span lang="ar">٦٥ ج.م</span><span lang="en">EGP 65</span></span></li><li class="it"><div class="itx"><h4><span lang="ar">كرواسون بالفستق</span><span lang="en">Pistachio Croissant</span></h4><p><span lang="ar">كريمة فستق وقطرات عسل</span><span lang="en">Pistachio cream and a drizzle of honey</span></p></div><i class="dots"></i><span class="pr"><span lang="ar">٩٥ ج.م</span><span lang="en">EGP 95</span></span></li><li class="it"><div class="itx"><h4><span lang="ar">كيك التمر والكراميل</span><span lang="en">Date & Caramel Cake</span></h4><p><span lang="ar">طري وساخن مع آيس كريم فانيلا</span><span lang="en">Warm, with vanilla ice cream</span></p></div><i class="dots"></i><span class="pr"><span lang="ar">١١٠ ج.م</span><span lang="en">EGP 110</span></span></li><li class="it"><div class="itx"><h4><span lang="ar">تشيز كيك سان سيباستيان</span><span lang="en">Basque Cheesecake</span></h4><p><span lang="ar">محروق من الأعلى وكريمي من الداخل</span><span lang="en">Burnt on top, creamy inside</span></p></div><i class="dots"></i><span class="pr"><span lang="ar">١٢٠ ج.م</span><span lang="en">EGP 120</span></span></li></ul></div>
+</div></section>
+<section id="gallery"><div class="wrap">
+ <div class="head rv"><span class="eyebrow"><span lang="ar">المعرض</span><span lang="en">Gallery</span></span><h2><span lang="ar">لحظات من المكان</span><span lang="en">Moments from the room</span></h2></div>
+ <div class="grid rv">
+  <figure><img data-img="cafe-2" alt="" loading="lazy"><figcaption><span lang="ar">ركننا المفضل عند الغروب</span><span lang="en">Our favourite corner at sunset</span></figcaption></figure>
+  <figure><img data-img="cafe-3" alt="" loading="lazy"><figcaption><span lang="ar">مخبوزات الصباح</span><span lang="en">Morning bakes</span></figcaption></figure>
+  <figure><img data-img="cafe-1" alt="" loading="lazy"><figcaption><span lang="ar">بور أوفر على أصوله</span><span lang="en">Pour-over, done properly</span></figcaption></figure>
+ </div>
+</div></section>
+<section class="visit" id="visit"><div class="wrap">
+ <div class="head rv"><span class="eyebrow"><span lang="ar">زورنا</span><span lang="en">Visit us</span></span><h2><span lang="ar">نستناك على الكورنيش</span><span lang="en">See you on the corniche</span></h2></div>
+ <div class="vgrid">
+  <div class="card rv"><h3><span lang="ar">مواعيد العمل</span><span lang="en">Opening hours</span></h3>
+   <ul class="hrs" id="hrs">
+    <li data-d="0,1,2,3,4"><span><span lang="ar">الأحد إلى الخميس</span><span lang="en">Sunday to Thursday</span></span><span class="t"><span lang="ar">٨ ص – ١٢ ص</span><span lang="en">8 AM – 12 AM</span></span></li>
+    <li data-d="5,6"><span><span lang="ar">الجمعة والسبت</span><span lang="en">Friday and Saturday</span></span><span class="t"><span lang="ar">٩ ص – ٢ ص</span><span lang="en">9 AM – 2 AM</span></span></li>
+   </ul></div>
+  <div class="card rv"><h3><span lang="ar">العنوان</span><span lang="en">Find us</span></h3>
+   <div class="map"><svg viewBox="0 0 400 170" preserveAspectRatio="xMidYMid slice" fill="none"><path d="M0 120c60-20 120 10 190-5s140-30 210-10v65H0Z" fill="rgba(111,127,99,.25)"/><g stroke="rgba(245,237,226,.16)" stroke-width="2"><path d="M-10 60 420 30M60-10 140 180M250-10 300 180M-10 110 420 90"/></g></svg><svg class="pin" viewBox="0 0 24 24"><use href="#pin"/></svg></div>
+   <div class="addr"><svg><use href="#pin"/></svg><span><span lang="ar">شارع الكورنيش، محطة الرمل، الإسكندرية</span><span lang="en">Corniche Road, Raml Station, Alexandria</span></span></div>
+   <div class="addr"><svg><use href="#cup"/></svg><span dir="ltr" style="unicode-bidi:isolate">+20 100 000 0000</span></div>
+   <div class="cbtns"><a class="btn p" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Raml+Station+Alexandria"><span lang="ar">افتح الخريطة</span><span lang="en">Open in Maps</span></a><a class="btn g" href="tel:+201000000000"><span lang="ar">اتصل بنا</span><span lang="en">Call us</span></a></div>
+  </div>
+ </div>
+</div></section>
+<footer><div class="wrap"><strong style="color:#f5ede2"><span lang="ar">قهوة الميناء</span><span lang="en">Mina Coffee Roasters</span></strong><span><span lang="ar">موقع تجريبي لمعرض أعمال، من تصميم عبد الفتاح عبد الحميد</span><span lang="en">Demo portfolio website, designed by Abdelfatah Abdelhamed</span></span></div></footer>
+<script>document.querySelectorAll('[data-img]').forEach(e=>fetch('img/'+e.dataset.img+'.txt').then(r=>r.text()).then(u=>{if(e.tagName==='IMG')e.src=u;else e.style.backgroundImage='url('+u+')'}));
+const root=document.documentElement;
+function setLang(l){root.lang=l;root.dir=l==='ar'?'rtl':'ltr';root.dataset.l=l;try{localStorage.setItem('lang',l)}catch(e){}
+document.querySelectorAll('[data-ph-'+l+']').forEach(e=>e.placeholder=e.getAttribute('data-ph-'+l));
+document.title=document.documentElement.getAttribute('data-title-'+l);}
+document.querySelectorAll('.langbtn').forEach(b=>b.addEventListener('click',()=>setLang(root.lang==='ar'?'en':'ar')));
+let saved='ar';try{saved=localStorage.getItem('lang')||'ar'}catch(e){}
+if(location.hash==='#en')saved='en';setLang(saved);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+const nav=document.querySelector('.nav');addEventListener('scroll',()=>nav.classList.toggle('sc',scrollY>30),{passive:true});
+const burger=document.querySelector('.burger');burger&&burger.addEventListener('click',()=>document.body.classList.toggle('mo'));
+document.querySelectorAll('.drawer a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('mo')));
+
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{document.querySelectorAll('.tab,.panel').forEach(e=>e.classList.remove('on'));t.classList.add('on');document.getElementById(t.dataset.t).classList.add('on')}));
+(function(){const n=new Date(new Date().toLocaleString('en-US',{timeZone:'Africa/Cairo'}));const d=n.getDay(),h=n.getHours()+n.getMinutes()/60;
+const wk=[0,1,2,3,4,5,6].map(i=>i);const fri=(d===5||d===6);const open=fri?(h>=9||h<2):(h>=8);
+const el=document.getElementById('openb'),t=document.getElementById('opent');
+t.innerHTML=open?'<span lang="ar">مفتوح الآن</span><span lang="en">Open now</span>':'<span lang="ar">مغلق الآن، نفتح ٨ ص</span><span lang="en">Closed now, opens at 8 AM</span>';el.classList.toggle('off',!open);
+document.querySelectorAll('#hrs li').forEach(li=>{if(li.dataset.d.split(',').map(Number).includes(d))li.classList.add('today')});})();
+</script></body></html>

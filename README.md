@@ -5,7 +5,7 @@
 موقع تجريبي لمقهى قهوة مختصة في الإسكندرية، بالعربية (RTL) والإنجليزية، مصمم للموبايل أولًا.
 A demo website for a specialty coffee shop in Alexandria. Arabic (RTL) and English, mobile first.
 
-![الصفحة الرئيسية](screenshot.svg)
+![Mobile, Arabic](screenshots/mobile-ar.png) ![Mobile, English](screenshots/mobile-en.png)
 
 ## المميزات | Features
 - تبديل فوري بين العربية (RTL) والإنجليزية (LTR) مع حفظ الاختيار | One-tap AR/EN switch, remembered between visits
